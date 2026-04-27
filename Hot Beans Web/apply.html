@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Bean | Apply Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="homepage.html">
+                <img src="IMAGES/logo.png" alt="Hot Beans Web Logo" id="site-logo">
+            </a>
+        </div>
+        <nav>
+            <a href="homepage.html">Home</a>
+            <a href="trainee.html">Trainees</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="apply.html">Apply</a>
+            <a href="courses.html">Courses</a>
+        </nav>
+    </header>
+
+    <main style="padding: 60px 10%; max-width: 800px; margin: 0 auto;">
+        <div class="content-box">
+            <h2 style="color: var(--accent-color);">Application Form</h2>
+            <p>Ready to join the bean? Fill out the details below.</p>
+            <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 20px 0;">
+            
+            <form action="#" method="post">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="email@example.com" required>
+
+                <label for="portfolio">Portfolio/GitHub Link</label>
+                <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/yourusername">
+
+                <label for="message">Cover Letter / Statement of Interest</label>
+                <textarea id="message" name="message" rows="6" placeholder="Tell us why you want to work at Hot Bean Web..."></textarea>
+
+                <button type="submit" class="btn">Send Application</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
